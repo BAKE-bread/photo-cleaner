@@ -12,7 +12,7 @@ import zipfile
 
 
 ROOT_FILES = {
-    '.gitignore', '.gitattributes', 'pyproject.toml', 'MANIFEST.in', 'README.md',
+    '.gitignore', '.gitattributes', 'pyproject.toml', 'MANIFEST.in', 'README.md', 'LICENSE',
     'requirements.txt', 'run.py', 'setup.bat', 'start.bat', 'fix_cuda.bat', 'install_runtime.py',
 }
 PATTERNS = {
